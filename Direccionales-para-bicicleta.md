@@ -8,8 +8,8 @@ El proyecto se baso en un prototipo, en el que se colocó una tira led sostenida
 ### Diagrama General
 ### Pasos
 > 1. Cargar el código "nombre" en el microcontrolador ESP12 mini.
-2. Hacer las conexiones respectivas como se muestra en el diagrama de conexión. Aquello incluye conectar los botones al microcontrolador y la tira led.
-3. Colocar las tira led en la parte trasera de la bicicleta, ya sea sujeta con un suncho o cinta, y los botones en el timón. (Puede ser necesario poner cables largos)
+> 2. Hacer las conexiones respectivas como se muestra en el diagrama de conexión. Aquello incluye conectar los botones al microcontrolador y la tira led.
+> 3. Colocar las tira led en la parte trasera de la bicicleta, ya sea sujeta con un suncho o cinta, y los botones en el timón. (Puede ser necesario poner cables largos)
 ### Diagrama de conexión 
 ## Citas y Referencias
 ## Licencia
