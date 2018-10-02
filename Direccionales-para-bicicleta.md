@@ -6,7 +6,7 @@ El proyecto se baso en un prototipo, en el que se colocó una tira led sostenida
 
 ## Procedimiento
 ### Diagrama General
-![diagrama general de conexiones]()
+![diagrama general de conexiones](https://github.com/FunPythonEC/Direccionales_para_bicicleta/blob/master/Imagenes/BicicletaDiagramaGeneral.png)
 ### Pasos
 > 1. Cargar el código "nombre" en el microcontrolador ESP12 mini.
 > 2. Hacer las conexiones respectivas como se muestra en el diagrama de conexión. Aquello incluye conectar los botones al microcontrolador y la tira led.
