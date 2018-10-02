@@ -13,4 +13,7 @@ El proyecto se baso en un prototipo, en el que se colocó una tira led sostenida
 > 3. Colocar las tira led en la parte trasera de la bicicleta, ya sea sujeta con un suncho o cinta, y los botones en el timón. (Puede ser necesario poner cables largos)
 ### Diagrama de conexión 
 ## Citas y Referencias
+* [MicroPython v1.9.4](https://docs.micropython.org/en/latest/)
+* [NeoPixel](https://docs.micropython.org/en/latest/esp8266/tutorial/neopixel.html)
 ## Licencia
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia de Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Direccionales para bicicleta</span> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional License</a>.
